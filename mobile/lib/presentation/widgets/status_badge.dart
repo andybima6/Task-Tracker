@@ -18,7 +18,7 @@ class StatusBadge extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       decoration: BoxDecoration(
-        color: (isDone ? AppColors.success : AppColors.pending).withOpacity(0.15),
+        color: (isDone ? AppColors.success : AppColors.pending).withValues(alpha: 0.15),
         borderRadius: BorderRadius.circular(20),
       ),
       child: Text(

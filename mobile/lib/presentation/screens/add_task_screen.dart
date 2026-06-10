@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../core/theme/app_theme.dart';
-import '../../data/models/task_model.dart';
 import '../providers/task_providers.dart';
 
 class AddTaskScreen extends ConsumerStatefulWidget {
