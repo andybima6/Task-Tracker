@@ -1,0 +1,32 @@
+# ---- Flutter (mobile/) ----
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/build/
+mobile/.packages
+mobile/.metadata
+mobile/pubspec.lock
+
+# Platform auto-generated
+**/ephemeral/
+**/Generated*.swift
+**/Generated*.java
+**/Generated*.h
+**/Generated*.m
+**/Generated*.cc
+**/generated_*.cmake
+**/generated_*.cc
+**/generated_*.h
+mobile/android/local.properties
+
+# ---- Go (backend/) ----
+backend/server
+backend/bin/
+*.out
+*.test
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.iml
+.DS_Store
